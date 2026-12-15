@@ -1,3 +1,44 @@
-# Progetto API Meteo****
+# **Progetto API Meteo**
 
-Link API utilizzate: [Weather API](https://openweathermap.org/api)
+*Meteo - Città di Castello*
+
+--------------------------------------------
+
+Link API utilizzati: [Weather API](https://openweathermap.org/api)
+
+----------------------------------------------------------
+
+## Applicazione Meteo - Città di Castello
+
+Progetto scolastico in Java per gestire ed elaborare i dati meteorologici di **Città di Castello**, usando una struttura dati compatibile con le API di **OpenWeatherMap**.
+
+## Descrizione del progetto
+
+Il programma permette di leggere e scrivere dati meteorologici (meteo attuale e previsioni future) in formato JSON.
+
+Al momento il progetto utilizza dei file JSON di esempio salvati in locale, ma è già strutturato per essere collegato in futuro alle API online di OpenWeatherMap.
+
+---
+
+## Struttura delle classi (UML)
+
+Il programma è diviso in quattro componenti principali:
+
+* **`Previsione`**: rappresenta i dati meteo di un singolo momento (data e ora, temperatura attuale, minima e massima, umidità, velocità del vento, descrizione e codice dell'icona).
+* **`Meteo`**: contiene i dati generali della città (nome, latitudine, longitudine), il meteo attuale (un oggetto `Previsione`) e la lista delle previsioni future (`List<Previsione>`).
+* **`ElaborazioneJSon`** *(Interfaccia)*: definisce i due metodi base per lavorare con il JSON (`serializza` e `deserializza`).
+* **`DataManager`**: implementa l'interfaccia `ElaborazioneJSon` e si occupa di trasformare i dati da testo JSON a oggetti Java e viceversa.
+
+---
+
+## Cosa fa il programma
+
+1. **Deserializzazione:** legge una stringa in formato JSON e crea gli oggetti Java `Meteo` e `Previsione`.
+2. **Serializzazione:** trasforma un oggetto `Meteo` in una stringa di testo in formato JSON.
+3. **Gestione previsioni:** permette di aggiungere e leggere le previsioni delle ore e dei giorni successivi.
+
+
+
+
+
+
